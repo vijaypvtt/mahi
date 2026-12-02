@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Raw unoptimized source photos (web-optimized JPGs live in src/assets/photos/)
+/photos/
+
+# OS & editor files
+.DS_Store
+*.log
